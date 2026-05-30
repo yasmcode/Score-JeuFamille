@@ -1,10 +1,10 @@
 "use strict";
 
 const players = [
-  { name: "Aymen",   initials: "Gou", color: "#1a3a5c", textColor: "#60a5fa" },
-  { name: "Boreha",  initials: "Gagu", color: "#1a3a2c", textColor: "#34d399" },
+  { name: "Aymen",   initials: "Grand Gou", color: "#1a3a5c", textColor: "#60a5fa" },
+  { name: "Younes",  initials: "Gagu", color: "#1a3a2c", textColor: "#34d399" },
   { name: "Yasmine", initials: "Goutte", color: "#3a1a2c", textColor: "#f472b6" },
-  { name: "Yassine", initials: "Petit gou", color: "#2e1a4a", textColor: "#a78bfa" }
+  { name: "Yassine", initials: "Gou", color: "#2e1a4a", textColor: "#a78bfa" }
 ];
 
 const games = [
