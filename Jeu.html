@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Score Tracker</title>
+  <link rel="stylesheet" href="jeu.css">
+  <script src="jeu.js" defer></script>
+</head>
+<body>
+  <div class="wrapper">
+    <div class="header">
+      <h1>🏆 Score Tracker</h1>
+      <p>Cliquez sur <strong>+</strong> après chaque victoire pour ajouter un point</p>
+    </div>
+
+    <table id="score-table">
+      <thead>
+        <tr>
+          <th class="game-label">Jeu</th>
+          <th id="h0"></th>
+          <th id="h1"></th>
+          <th id="h2"></th>
+          <th id="h3"></th>
+        </tr>
+      </thead>
+      <tbody id="tbody"></tbody>
+      <tfoot>
+        <tr>
+          <td class="total-label">Total</td>
+          <td id="t0"></td>
+          <td id="t1"></td>
+          <td id="t2"></td>
+          <td id="t3"></td>
+        </tr>
+      </tfoot>
+    </table>
+
+    <div class="actions">
+      <button class="btn-reset" onclick="resetAll()">🔄 Reset scores</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

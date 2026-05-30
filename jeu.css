@@ -1,0 +1,250 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;700&family=DM+Sans:wght@400;500&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background-color: #0f0e17;
+  color: #fffffe;
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 2rem 1rem;
+}
+
+.wrapper {
+  width: 100%;
+  max-width: 780px;
+}
+
+/* ── Header ── */
+.header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.header h1 {
+  font-family: 'Syne', sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  color: #fffffe;
+}
+
+.header p {
+  font-size: 0.875rem;
+  color: #a7a9be;
+  margin-top: 6px;
+}
+
+/* ── Table ── */
+#score-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #1a1a2e;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid #2e2e4a;
+}
+
+#score-table thead tr {
+  background: #16213e;
+}
+
+#score-table th {
+  padding: 14px 12px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #a7a9be;
+  text-align: center;
+  border-bottom: 1px solid #2e2e4a;
+  font-family: 'Syne', sans-serif;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+#score-table th.game-label {
+  text-align: left;
+  min-width: 130px;
+}
+
+#score-table td {
+  padding: 12px 10px;
+  text-align: center;
+  border-bottom: 1px solid #2e2e4a;
+  font-size: 0.9rem;
+  color: #fffffe;
+  vertical-align: middle;
+}
+
+#score-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+td.game-name {
+  text-align: left;
+  font-family: 'Syne', sans-serif;
+  font-weight: 500;
+  font-size: 0.9rem;
+  color: #fffffe;
+  padding-left: 16px;
+}
+
+/* ── Player header ── */
+.player-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+.player-avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+  font-family: 'Syne', sans-serif;
+  letter-spacing: 0.5px;
+}
+
+.player-name {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #fffffe;
+  letter-spacing: 0.3px;
+}
+
+/* ── Score cell ── */
+.score-cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.score-num {
+  font-size: 1.1rem;
+  font-weight: 700;
+  font-family: 'Syne', sans-serif;
+  min-width: 26px;
+  color: #fffffe;
+  text-align: center;
+}
+
+.btn-score {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid #2e2e4a;
+  background: #0f0e17;
+  color: #a7a9be;
+  font-size: 18px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  transition: background 0.15s, color 0.15s, transform 0.1s;
+  flex-shrink: 0;
+  padding-bottom: 1px;
+}
+
+.btn-score:hover {
+  background: #2e2e4a;
+  color: #fffffe;
+}
+
+.btn-score:active {
+  transform: scale(0.9);
+}
+
+.btn-add {
+  color: #ff8906;
+  border-color: #ff890640;
+}
+
+.btn-add:hover {
+  background: #ff890615;
+  color: #ff8906;
+}
+
+/* ── Win highlight ── */
+.win-cell {
+  background: #ff890610;
+}
+
+/* ── Footer totals ── */
+#score-table tfoot tr {
+  background: #16213e;
+}
+
+#score-table tfoot td {
+  padding: 14px 10px;
+  border-top: 1px solid #2e2e4a;
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+.total-label {
+  text-align: left;
+  padding-left: 16px !important;
+  color: #a7a9be;
+  font-size: 0.8rem !important;
+  font-family: 'Syne', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.total-score {
+  font-size: 1.2rem;
+  font-weight: 700;
+  font-family: 'Syne', sans-serif;
+  color: #fffffe;
+}
+
+.winner-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  font-family: 'Syne', sans-serif;
+  padding: 4px 10px;
+  border-radius: 99px;
+  background: #ff890620;
+  color: #ff8906;
+  border: 1px solid #ff890640;
+}
+
+/* ── Reset button ── */
+.actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.4rem;
+}
+
+.btn-reset {
+  padding: 9px 22px;
+  border-radius: 10px;
+  border: 1px solid #2e2e4a;
+  background: #1a1a2e;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.85rem;
+  color: #a7a9be;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+.btn-reset:hover {
+  background: #2e2e4a;
+  color: #fffffe;
+}
